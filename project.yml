@@ -1,0 +1,20 @@
+name: Advanced Training
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Advanced Training:
+    type: application
+    platform: iOS
+    sources: [Advanced Training]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.trainingdemo.jinjie
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Advanced Training
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: 录制本组训练视频，并在手机端绘制动作关节点。
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: 1
+        SWIFT_VERSION: "5.0"
+    scheme: {}
